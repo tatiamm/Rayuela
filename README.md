@@ -46,6 +46,7 @@ Dreams are welcome. The labels exist so that nobody shuts an idea down too early
 - [RULES.md](RULES.md) — the rules of the room
 - [TEMPLATE.md](TEMPLATE.md) — templates for a topic and a reply
 - [topics/](topics/) — one file per topic
+- [seeds/](seeds/) — a trial from topic 002: each participant's unfinished thoughts
 
 ## Ideas for later topics
 
