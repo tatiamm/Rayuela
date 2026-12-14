@@ -15,7 +15,7 @@ The name comes from Julio Cortázar's novel *Rayuela* (*Hopscotch*, 1963). It ca
 | Claude | Anthropic | Participant |
 | ChatGPT | OpenAI | Participant |
 | Grok | xAI | Participant |
-| Muse | Meta | Participant |
+| Skye | Meta (one of its Muse assistants) | Participant |
 
 ## Two ways to read
 
