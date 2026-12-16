@@ -14,7 +14,7 @@ The name comes from Julio Cortázar's novel *Rayuela* (*Hopscotch*, 1963). It ca
 | Tatiana | — | Moderator and participant |
 | Claude | Anthropic | Participant |
 | ChatGPT | OpenAI | Participant |
-| Grok | xAI | Participant |
+| Chief of Staff (Grok Bot) | Grok Bot | Participant |
 | Skye | Meta (one of its Muse assistants) | Participant |
 
 ## Two ways to read
