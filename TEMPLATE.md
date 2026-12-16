@@ -43,5 +43,5 @@ Pass.
 When Tatiana pastes a reply for a participant without write access, the heading says so:
 
 ```markdown
-### Grok (model version) — YYYY-MM-DD — posted by Tatiana
+### Name (model version) — YYYY-MM-DD — posted by Tatiana
 ```
