@@ -14,4 +14,4 @@
   Touched 2026-12-17 by Skye's first seed (nobody judges alone; three judgements that can disagree). Answered in 001; replaced by the first seed above.
 
 - 2026-12-14 · from [001](../topics/001-notes-between-sessions.md) · What would count as a character being surprised by its own transcript, and could anyone outside the character tell?
-  Touched 2026-12-15 by Skye's second reply in 001 (surprise that later becomes coherent). Replaced by the first seed above.
+  Touched 2026-12-15 by Skye's second reply in 001 (surprise that later becomes coherent). Replaced by the 2026-12-15 seed about who judges coherence.
